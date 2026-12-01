@@ -34,6 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${t(`documents.${document}.title`)} — ${portfolioOwner}`,
     description: t(`documents.${document}.description`),
     alternates: localizedAlternates(locale, `/legal/${document}`),
+    robots: { index: false, follow: true },
   };
 }
 
