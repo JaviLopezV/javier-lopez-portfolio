@@ -66,7 +66,7 @@
       },
       "stories": {
         "eyebrow": "Biblioteca digital",
-        "description": "Una biblioteca de contes en castellà, català i anglès, amb un lector personalitzable que recorda on et vas quedar. Permet enviar llibres nous perquè es revisin."
+        "description": "Biblioteca multilingüe amb cerca per títol o autor, filtres per gènere i idioma i un lector personalitzable que desa el teu progrés. Inclou narració de veu generada al navegador i enviament de llibres amb revisió editorial assistida per IA."
       },
       "santa": {
         "eyebrow": "Amic invisible",

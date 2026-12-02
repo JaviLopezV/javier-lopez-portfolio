@@ -239,10 +239,10 @@ export default function ProjectPreview({
             borderRadius: 3,
             bgcolor: tone,
             backgroundImage:
-              "linear-gradient(90deg, #162d27e6, #162d2726), url(/arrow-stories-forest.svg)",
+              "linear-gradient(90deg, #0b1528f0, #0b152838), url(/arrow-stories-starry-night.webp)",
             backgroundPosition: "center",
             backgroundSize: "cover",
-            color: "#fff5d6",
+            color: "#edf2fa",
             display: "grid",
             alignContent: "center",
             px: { xs: 3, md: 4 },
@@ -251,11 +251,11 @@ export default function ProjectPreview({
           <Typography
             sx={{
               fontFamily: "Georgia, serif",
-              fontSize: { xs: 38, md: 52 },
+              fontSize: { xs: 28, md: 38 },
               lineHeight: 1,
             }}
           >
-            ◒ lumbre.
+            ◒ Arrow Stories
           </Typography>
           <Typography sx={{ mt: 1, fontSize: 12, fontWeight: 700 }}>
             {t("projects.stories.eyebrow")}

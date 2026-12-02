@@ -12,10 +12,10 @@ import ProjectPreview from "./project-preview";
 const featuredProject = {
   id: "stories",
   category: "apps",
-  title: "Lumbre · Arrow Stories",
+  title: "Arrow Stories",
   url: "https://arrow-stories.vercel.app/",
-  tags: ["Next.js", "TypeScript", "i18n"],
-  tone: "#345548",
+  tags: ["Next.js", "Neon Postgres", "Piper TTS"],
+  tone: "#284d79",
   preview: "stories",
 } as const;
 

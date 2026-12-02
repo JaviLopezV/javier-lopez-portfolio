@@ -201,8 +201,8 @@ a {
   border-radius: 24px;
   color: #f9f9ee;
   background:
-    linear-gradient(0deg, #10241f 5%, #10241f57 65%),
-    #345548 url("/arrow-stories-forest.svg") center / cover no-repeat;
+    linear-gradient(0deg, #0b1528 5%, #0b152857 65%),
+    #0b1528 url("/arrow-stories-starry-night.webp") center / cover no-repeat;
   text-decoration: none;
   box-shadow: 0 16px 36px #26382c24;
   transition: box-shadow 180ms ease;

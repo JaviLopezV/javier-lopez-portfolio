@@ -66,7 +66,7 @@
       },
       "stories": {
         "eyebrow": "Digital library",
-        "description": "A library of stories in Spanish, Catalan and English, with a customizable reader that remembers where you left off. Readers can submit new books for review."
+        "description": "A multilingual library with title and author search, genre and language filters, and a customizable reader that saves your progress. Includes voice narration generated in the browser and book submissions with AI-assisted editorial review."
       },
       "santa": {
         "eyebrow": "Secret Santa",
