@@ -1,79 +1,55 @@
 "use client";
 
-import { Container, Link, Stack, Typography } from "@jlopvil/mui-kit";
-import { Box } from "@mui/material";
+import { ArrowOutward, ArrowUpward, MailOutline } from "@mui/icons-material";
+import { Container } from "@jlopvil/mui-kit";
 import { useTranslations } from "next-intl";
-import { Link as LocaleLink } from "../../i18n/navigation";
+import { Link } from "../../i18n/navigation";
+import "./site-footer.css";
+
+const email = "jlopvil@gmail.com";
 
 export default function SiteFooter() {
   const t = useTranslations("Home");
+
   return (
-    <Box
-      component="footer"
-      sx={{
-        bgcolor: "var(--ink)",
-        color: "var(--paper)",
-        py: { xs: 7, md: 10 },
-      }}
-    >
+    <footer className="portfolio-footer">
       <Container maxWidth={false} sx={{ px: { xs: 2.5, md: 5, lg: 8 } }}>
-        <Typography
-          sx={{
-            fontSize: { xs: 44, md: 84 },
-            fontWeight: 800,
-            letterSpacing: "-.06em",
-            lineHeight: 0.95,
-            maxWidth: 900,
-            mb: 3,
-          }}
-        >
-          {t("footerTitle")}
-        </Typography>
-        <Link
-          href="mailto:jlopvil@gmail.com"
-          color="inherit"
-          underline="always"
-          sx={{ display: "inline-block", fontSize: { xs: 20, md: 28 }, mb: 7 }}
-        >
-          jlopvil@gmail.com
-        </Link>
-        <Stack
-          direction={{ xs: "column", sm: "row" }}
-          justifyContent="space-between"
-          gap={2}
-          sx={{ pt: 3, borderTop: "1px solid #494a44" }}
-        >
-          <Typography sx={{ color: "#a9aaa1" }}>
-            {t("footerCopyright")}
-          </Typography>
-          <Stack direction="row" flexWrap="wrap" gap={2}>
-            <Link
-              component={LocaleLink}
-              href="/legal/legal"
-              color="inherit"
-              underline="hover"
-            >
-              {t("legalNotice")}
+        <div className="footer-main">
+          <div className="footer-intro">
+            <h2>{t("footerTitle")}</h2>
+            <p>{t("availability")}</p>
+          </div>
+          <a className="footer-contact" href={`mailto:${email}`}>
+            <MailOutline aria-hidden="true" />
+            <span>
+              <strong>{t("footerContact")}</strong>
+              <small>{email}</small>
+            </span>
+            <ArrowOutward aria-hidden="true" />
+          </a>
+        </div>
+
+        <div className="footer-bottom">
+          <div className="footer-identity">
+            <Link href="/" className="footer-mark" aria-label="Javier López Villanueva">
+              JL.
             </Link>
-            <Link
-              component={LocaleLink}
-              href="/legal/privacy"
-              color="inherit"
-              underline="hover"
-            >
-              {t("privacyPolicy")}
-            </Link>
-            <Link
-              component={LocaleLink}
-              href="/legal/cookies"
-              color="inherit"
-              underline="hover"
-            >
-              {t("cookiePolicy")}
-            </Link>
-          </Stack>
-        </Stack>
+            <div>
+              <p>{t("footerCopyright")}</p>
+              <p>{t("location")}</p>
+            </div>
+          </div>
+          <nav className="footer-links" aria-label={t("footerNavigation")}>
+            <Link href="/legal/legal">{t("legalNotice")}</Link>
+            <Link href="/legal/privacy">{t("privacyPolicy")}</Link>
+            <Link href="/legal/cookies">{t("cookiePolicy")}</Link>
+          </nav>
+          <a className="footer-top" href="#">
+            <ArrowUpward aria-hidden="true" />
+            <span>{t("footerBackToTop")}</span>
+          </a>
+        </div>
       </Container>
-    </Box>
+    </footer>
   );
 }

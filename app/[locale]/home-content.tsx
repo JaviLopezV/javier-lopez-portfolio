@@ -9,6 +9,16 @@ import { Link as LocaleLink } from "../../i18n/navigation";
 import { portfolioOwner } from "../portfolio";
 import ProjectPreview from "./project-preview";
 
+const featuredProject = {
+  id: "stories",
+  category: "apps",
+  title: "Lumbre · Arrow Stories",
+  url: "https://arrow-stories.vercel.app/",
+  tags: ["Next.js", "TypeScript", "i18n"],
+  tone: "#345548",
+  preview: "stories",
+} as const;
+
 const projects = [
   {
     id: "learn",
@@ -82,15 +92,7 @@ const projects = [
     tone: "#1565c0",
     preview: "muiKit",
   },
-  {
-    id: "stories",
-    category: "apps",
-    title: "Lumbre · Arrow Stories",
-    url: "https://arrow-stories.vercel.app/",
-    tags: ["Next.js", "TypeScript", "i18n"],
-    tone: "#345548",
-    preview: "stories",
-  },
+  featuredProject,
 ] as const;
 
 export function HeroSection() {
@@ -140,12 +142,21 @@ export function HeroSection() {
           </Button>
         </div>
       </div>
-      <div className="hero-art" aria-hidden="true">
-        <div className="art-grid" />
-        <div className="orbit orbit-one" />
-        <div className="orbit orbit-two" />
-        <div className="art-symbol">↗</div>
-      </div>
+      <a
+        className="hero-feature"
+        href={featuredProject.url}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span className="hero-feature-copy">
+          <span>{t("featuredProject")}</span>
+          <strong>{featuredProject.title}</strong>
+          <span>{t(`projects.${featuredProject.id}.eyebrow`)}</span>
+        </span>
+        <span className="hero-feature-arrow" aria-hidden="true">
+          <ArrowOutward />
+        </span>
+      </a>
     </section>
   );
 }
