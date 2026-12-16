@@ -22,6 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: t("description"),
     alternates: localizedAlternates(locale),
     openGraph: {
+      siteName: portfolioOwner,
       title: t("openGraphTitle"),
       description: t("openGraphDescription"),
       url: localizedUrl(locale),
@@ -57,6 +58,7 @@ export default async function HomePage({ params }: Props) {
       "@type": "Person",
       "@id": new URL("#javier-lopez-villanueva", siteUrl).href,
       name: portfolioOwner,
+      alternateName: "Javier Lopez Villanueva",
       description: t("description"),
       url: localizedUrl(routing.defaultLocale),
     },

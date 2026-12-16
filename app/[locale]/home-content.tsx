@@ -104,12 +104,8 @@ export function HeroSection() {
           <span className="status-dot" aria-hidden="true" />
           {t("location")}
         </div>
-        <h1>
-          {t("heroTitle")} <span>{t("heroEmphasis")}</span>
-        </h1>
-        <p className="hero-description">
-          {t("heroDescription", { name: portfolioOwner })}
-        </p>
+        <h1>{portfolioOwner}</h1>
+        <p className="hero-description">{t("heroDescription")}</p>
         <div className="hero-actions">
           <Button
             href="#proyectos"
