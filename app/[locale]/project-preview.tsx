@@ -7,7 +7,7 @@ import LvPreview from "./lv-preview";
 import {
   ArrowPreview,
   MuiKitPreview,
-  PilatesPreview,
+  TurniaPreview,
 } from "./project-preview-cards";
 
 function LearnSantaPreview({
@@ -85,7 +85,7 @@ export default function ProjectPreview({
   type:
     | "cv"
     | "aj"
-    | "pilates"
+    | "turnia"
     | "muiKit"
     | "arrow"
     | "lv"
@@ -226,8 +226,8 @@ export default function ProjectPreview({
             {t("fireCaption")}
           </Typography>
         </Box>
-      ) : type === "pilates" ? (
-        <PilatesPreview tone={tone} />
+      ) : type === "turnia" ? (
+        <TurniaPreview tone={tone} />
       ) : type === "arrow" ? (
         <ArrowPreview tone={tone} />
       ) : type === "stories" ? (

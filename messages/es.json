@@ -42,9 +42,9 @@
         "eyebrow": "Web corporativa",
         "description": "Plataforma multidioma para una empresa especializada en protección contra incendios, mantenimiento e inspecciones de baja tensión."
       },
-      "pilates": {
-        "eyebrow": "Plataforma de gestión",
-        "description": "Aplicación multidioma para gestionar clases de pilates, reservas, usuarios y contenidos desde una experiencia diferenciada para clientes y administración."
+      "turnia": {
+        "eyebrow": "Plataforma de reservas",
+        "description": "Los negocios publican sus horarios y gestionan las citas desde un panel. Sus clientes pueden reservar con un enlace sin crear una cuenta."
       },
       "muiKit": {
         "eyebrow": "Sistema de diseño",
@@ -228,7 +228,7 @@
     "eyebrow": "Sobre mí",
     "title": "Tecnología con criterio.\nProducto con propósito.",
     "intro": "Soy Javier López Villanueva, desarrollador full stack especializado en frontend. Combino el desarrollo de aplicaciones de extremo a extremo con la arquitectura frontend y el liderazgo de equipo para crear productos fiables y mantenibles.",
-    "independentWork": "Además del trabajo en producto, desarrollo plataformas multidioma, herramientas privadas y una librería pública de componentes React. Entre mis proyectos están Next CV Builder, Personal & Pilates, Mantenimientos AJ, Template Web Arrow y la web de Lidia Villanueva Bolívar, con atención a la accesibilidad, la experiencia de usuario y la calidad del código.",
+    "independentWork": "Además del trabajo en producto, desarrollo plataformas multidioma, herramientas privadas y una librería pública de componentes React. Entre mis proyectos están Next CV Builder, Turnia, Mantenimientos AJ, Template Web Arrow y la web de Lidia Villanueva Bolívar, con atención a la accesibilidad, la experiencia de usuario y la calidad del código.",
     "experience": "Experiencia",
     "skills": "Stack principal",
     "education": "Formación",

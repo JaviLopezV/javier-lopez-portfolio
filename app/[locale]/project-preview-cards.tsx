@@ -3,7 +3,7 @@
 import { Stack, Typography } from "@jlopvil/mui-kit";
 import { Box } from "@mui/material";
 
-export function PilatesPreview({ tone }: { tone: string }) {
+export function TurniaPreview({ tone }: { tone: string }) {
   const days = ["L", "M", "X", "J", "V"];
   return (
     <Box sx={{ pt: 3 }}>
@@ -15,17 +15,17 @@ export function PilatesPreview({ tone }: { tone: string }) {
       >
         <Box>
           <Box sx={{ width: 112, height: 9, bgcolor: tone, mb: 1 }} />
-          <Box sx={{ width: 76, height: 5, bgcolor: "#d8cec8" }} />
+          <Box sx={{ width: 76, height: 5, bgcolor: "#ddd6fe" }} />
         </Box>
         <Box
-          sx={{ width: 52, height: 24, borderRadius: 12, bgcolor: "#efe6e1" }}
+          sx={{ width: 52, height: 24, borderRadius: 12, bgcolor: "#ede9fe" }}
         />
       </Stack>
       <Box
         sx={{
           display: "grid",
           gridTemplateColumns: "repeat(5, 1fr)",
-          border: "1px solid #e2d9d4",
+          border: "1px solid #e2e8f0",
           minHeight: { xs: 165, md: 245 },
         }}
       >
@@ -34,7 +34,7 @@ export function PilatesPreview({ tone }: { tone: string }) {
             key={day}
             sx={{
               p: { xs: 0.75, md: 1.25 },
-              borderRight: index < days.length - 1 ? "1px solid #e2d9d4" : 0,
+              borderRight: index < days.length - 1 ? "1px solid #e2e8f0" : 0,
             }}
           >
             <Typography
@@ -47,8 +47,8 @@ export function PilatesPreview({ tone }: { tone: string }) {
                 key={sessionIndex}
                 sx={{
                   height: { xs: 38, md: 52 },
-                  bgcolor: sessionIndex ? "#f5efeb" : tone + "18",
-                  borderLeft: "3px solid " + (sessionIndex ? "#cbb9af" : tone),
+                  bgcolor: sessionIndex ? "#f1f5f9" : tone + "18",
+                  borderLeft: "3px solid " + (sessionIndex ? "#94a3b8" : tone),
                   mb: 1,
                   p: 0.75,
                 }}
@@ -57,11 +57,11 @@ export function PilatesPreview({ tone }: { tone: string }) {
                   sx={{
                     width: "75%",
                     height: 4,
-                    bgcolor: sessionIndex ? "#cbb9af" : tone,
+                    bgcolor: sessionIndex ? "#94a3b8" : tone,
                     mb: 0.75,
                   }}
                 />
-                <Box sx={{ width: "48%", height: 3, bgcolor: "#d9d2ce" }} />
+                <Box sx={{ width: "48%", height: 3, bgcolor: "#cbd5e1" }} />
               </Box>
             ))}
           </Box>

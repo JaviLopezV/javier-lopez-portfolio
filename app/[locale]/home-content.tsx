@@ -57,13 +57,13 @@ const projects = [
     preview: "aj",
   },
   {
-    id: "pilates",
+    id: "turnia",
     category: "apps",
-    title: "Personal & Pilates",
-    url: "https://personal-and-pilates.vercel.app/",
+    title: "Turnia",
+    url: "https://turnia-topaz.vercel.app/",
     tags: ["Next.js", "Prisma", "Bookings"],
-    tone: "#8b5f4d",
-    preview: "pilates",
+    tone: "#6d28d9",
+    preview: "turnia",
   },
   {
     id: "arrow",
