@@ -10,10 +10,9 @@
     "navProjects": "Projects",
     "navigation": "Main navigation",
     "languageSelector": "Select language",
-    "availability": "Available for new opportunities",
     "location": "Cerdanyola del Vallès, Barcelona",
-    "heroDescription": "I’m a full-stack developer specialising in frontend. I design and build web applications with React, Next.js and TypeScript.",
-    "viewWork": "View selected work",
+    "heroDescription": "Based in Barcelona, I build websites and apps with React, Next.js and TypeScript. I also lead frontend teams and design component libraries.",
+    "viewWork": "View projects",
     "selectedWork": "Selected work",
     "visitProject": "Visit project",
     "openProject": "Open {title}",
@@ -72,7 +71,7 @@
       }
     },
     "navAbout": "About me",
-    "workIntro": "Different ideas. The same attention to detail.",
+    "workIntro": "Filter by project type and explore the live work.",
     "filterLabel": "Filter projects",
     "resultCount": "{count} projects",
     "filters": {
@@ -80,7 +79,19 @@
       "apps": "Apps",
       "web": "Websites",
       "tools": "Tools"
-    }
+    },
+    "contact": "Contact",
+    "role": "Full-stack developer · Frontend specialist",
+    "featureDetail": "Search by author, listen to a story and pick up where you left off.",
+    "projectTitle": "For your business",
+    "projectText": "I build websites that explain your services and custom apps to manage bookings, customers and everyday tasks.",
+    "projectAction": "Tell me about your project",
+    "projectSubject": "Web development project",
+    "projectBody": "Hi Javier,\n\nI’d like to build…\nThe goal is…\nMy timeline is…",
+    "copy": "Copy email",
+    "copied": "Email copied",
+    "manual": "Select the address to copy it",
+    "footerIntro": "Tell me what you have in mind for your website."
   },
   "Legal": {
     "backHome": "Back to home",
@@ -216,7 +227,9 @@
           },
           {
             "title": "Contact",
-            "paragraphs": ["Questions about this policy: jlopvil@gmail.com."]
+            "paragraphs": [
+              "Questions about this policy: jlopvil@gmail.com."
+            ]
           }
         ]
       }
@@ -268,11 +281,16 @@
       "contact": "Email me"
     },
     "viewResume": "View CV (PDF)",
-    "resumePreviewAlt": "Preview of Javier López Villanueva’s CV"
+    "resumePreviewAlt": "Preview of Javier López Villanueva’s CV",
+    "teamTitle": "For your team",
+    "teamText": "I combine hands-on development with technical leadership. I design frontend architecture, review code and mentor developers from planning through delivery.",
+    "teamAction": "Discuss a role",
+    "teamSubject": "Job opportunity",
+    "teamBody": "Hi Javier,\n\nI’m reaching out from…\nWe’re looking for…\nThe working arrangement is…"
   },
-  "InterviewAccess": {
+  "Access": {
     "title": "Access About me",
-    "description": "Enter the code I shared with you to view my experience, cover letter and CV.",
+    "description": "Enter the code I shared with you to access this section.",
     "code": "Access code",
     "cancel": "Back to portfolio",
     "submit": "Unlock",

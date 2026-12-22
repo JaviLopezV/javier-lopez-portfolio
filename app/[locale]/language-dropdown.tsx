@@ -17,7 +17,9 @@ export default function LanguageDropdown() {
       value={locale}
       label={t("languageSelector")}
       options={languages}
-      onChange={(nextLocale) => router.push(pathname, { locale: nextLocale })}
+      onChange={(nextLocale) =>
+        router.replace(pathname + window.location.hash, { locale: nextLocale })
+      }
       sx={{ color: "var(--ink)", borderColor: "var(--line)" }}
     />
   );

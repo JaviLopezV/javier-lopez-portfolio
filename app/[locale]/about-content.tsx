@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { ArrowOutward } from "@mui/icons-material";
+import { email } from "../portfolio";
+import { ArrowOutward, GroupsOutlined } from "@mui/icons-material";
 import { Link, Stack, Typography } from "@jlopvil/mui-kit";
 import { Box, Button, Chip } from "@mui/material";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -32,6 +33,27 @@ async function CoverLetter() {
         {t("coverLetter.contact")}
       </Link>
     </Box>
+  );
+}
+
+async function TeamContact() {
+  const t = await getTranslations("About");
+  return (
+    <section className="collab private-contact">
+      {" "}
+      <article>
+        <div className="collab-heading">
+          <GroupsOutlined />
+          <h2>{t("teamTitle")}</h2>
+        </div>
+        <p>{t("teamText")}</p>
+        <a
+          href={`mailto:${email}?subject=${encodeURIComponent(t("teamSubject"))}&body=${encodeURIComponent(t("teamBody"))}`}
+        >
+          {t("teamAction")} <ArrowOutward fontSize="small" />
+        </a>
+      </article>
+    </section>
   );
 }
 
@@ -91,6 +113,7 @@ export async function AboutContent() {
           >
             {t("independentWork")}
           </Typography>
+          <TeamContact />
           <CoverLetter />
           <Box component="section">
             <Typography

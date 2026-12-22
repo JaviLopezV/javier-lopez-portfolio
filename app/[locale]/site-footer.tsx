@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "../../i18n/navigation";
 import "./site-footer.css";
 
-const email = "jlopvil@gmail.com";
+import { email } from "../portfolio";
 
 export default function SiteFooter() {
   const t = useTranslations("Home");
@@ -17,7 +17,7 @@ export default function SiteFooter() {
         <div className="footer-main">
           <div className="footer-intro">
             <h2>{t("footerTitle")}</h2>
-            <p>{t("availability")}</p>
+            <p>{t("footerIntro")}</p>
           </div>
           <a className="footer-contact" href={`mailto:${email}`}>
             <MailOutline aria-hidden="true" />

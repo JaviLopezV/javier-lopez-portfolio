@@ -10,10 +10,9 @@
     "navProjects": "Projectes",
     "navigation": "Navegació principal",
     "languageSelector": "Selecciona l’idioma",
-    "availability": "Disponible per a nous reptes",
     "location": "Cerdanyola del Vallès, Barcelona",
-    "heroDescription": "Soc desenvolupador full stack especialitzat en frontend. Dissenyo i desenvolupo aplicacions web amb React, Next.js i TypeScript.",
-    "viewWork": "Veure projectes destacats",
+    "heroDescription": "Des de Barcelona, desenvolupo webs i aplicacions amb React, Next.js i TypeScript. També lidero equips frontend i dissenyo sistemes de components.",
+    "viewWork": "Veure projectes",
     "selectedWork": "Projectes destacats",
     "visitProject": "Visitar el projecte",
     "openProject": "Obrir {title}",
@@ -72,7 +71,7 @@
       }
     },
     "navAbout": "Sobre mi",
-    "workIntro": "Idees diferents. La mateixa atenció al detall.",
+    "workIntro": "Filtra per tipus de projecte i prova’n cadascun en directe.",
     "filterLabel": "Filtrar projectes",
     "resultCount": "{count} projectes",
     "filters": {
@@ -80,7 +79,19 @@
       "apps": "Aplicacions",
       "web": "Webs",
       "tools": "Eines"
-    }
+    },
+    "contact": "Contacte",
+    "role": "Desenvolupador full stack · Especialista en frontend",
+    "featureDetail": "Cerca per autor, escolta un conte i reprèn la lectura on la vas deixar.",
+    "projectTitle": "Per al teu negoci",
+    "projectText": "Creo webs que expliquen els teus serveis i aplicacions a mida per gestionar reserves, clients i tasques del dia a dia.",
+    "projectAction": "Explica’m el teu projecte",
+    "projectSubject": "Projecte de desenvolupament web",
+    "projectBody": "Hola Javier,\n\nM’agradaria desenvolupar…\nL’objectiu és…\nEl termini que tinc al cap és…",
+    "copy": "Copia el correu",
+    "copied": "Correu copiat",
+    "manual": "Selecciona el correu per copiar-lo",
+    "footerIntro": "Explica’m què tens al cap per al teu web."
   },
   "Legal": {
     "backHome": "Tornar a l’inici",
@@ -270,11 +281,16 @@
       "contact": "Contacta per correu"
     },
     "viewResume": "Veure el CV (PDF, en castellà)",
-    "resumePreviewAlt": "Vista prèvia del currículum de Javier López Villanueva"
+    "resumePreviewAlt": "Vista prèvia del currículum de Javier López Villanueva",
+    "teamTitle": "Per al teu equip",
+    "teamText": "Combino programació i lideratge tècnic. Defineixo l’arquitectura frontend, reviso codi i acompanyo altres desenvolupadors des de la planificació fins al lliurament.",
+    "teamAction": "Proposa’m una feina",
+    "teamSubject": "Oportunitat professional",
+    "teamBody": "Hola Javier,\n\nT’escric des de…\nBusquem algú per…\nLa modalitat de treball és…"
   },
-  "InterviewAccess": {
+  "Access": {
     "title": "Accés a Sobre mi",
-    "description": "Introdueix el codi que t’he compartit per veure la meva trajectòria, carta de presentació i CV.",
+    "description": "Introdueix el codi que t’he compartit per accedir a aquesta secció.",
     "code": "Codi d’accés",
     "cancel": "Tornar al portafolis",
     "submit": "Accedeix",

@@ -1,99 +1,20 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowOutward, LockOutlined, NorthEast } from "@mui/icons-material";
-import { Button, Link, Stack, Typography } from "@jlopvil/mui-kit";
+import {
+  ArrowOutward,
+  ArrowDownward,
+  NorthEast,
+  ContentCopy,
+  Check,
+  CodeRounded,
+} from "@mui/icons-material";
+import { Link, Stack, Typography } from "@jlopvil/mui-kit";
 import { Chip } from "@mui/material";
 import { useTranslations } from "next-intl";
-import { Link as LocaleLink } from "../../i18n/navigation";
-import { portfolioOwner } from "../portfolio";
+import { email, portfolioOwner } from "../portfolio";
+import { projects, featuredProject } from "../projects";
 import ProjectPreview from "./project-preview";
-
-const featuredProject = {
-  id: "stories",
-  category: "apps",
-  title: "Arrow Stories",
-  url: "https://arrow-stories.vercel.app/",
-  tags: ["Next.js", "Neon Postgres", "Piper TTS"],
-  tone: "#284d79",
-  preview: "stories",
-} as const;
-
-const projects = [
-  {
-    id: "learn",
-    title: "Arrow Learn Games",
-    url: "https://arrow-learn-games.vercel.app/",
-    tags: ["Next.js", "TypeScript", "i18n"],
-    tone: "#6554c0",
-    preview: "learn",
-    category: "apps",
-  },
-  {
-    id: "santa",
-    title: "Arrow Secret Santa",
-    url: "https://arrow-secret-santa.vercel.app/",
-    tags: ["Next.js", "Redis", "Email"],
-    tone: "#b84350",
-    preview: "santa",
-    category: "apps",
-  },
-  {
-    id: "cv",
-    category: "apps",
-    title: "Next CV Builder",
-    url: "https://arrow-cv-builder.vercel.app/",
-    tags: ["Next.js", "i18n", "Local-first"],
-    tone: "#702457",
-    preview: "cv",
-  },
-  {
-    id: "aj",
-    category: "web",
-    title: "Mantenimientos AJ",
-    url: "https://mantenimientos-aj.vercel.app/es",
-    tags: ["Next.js", "i18n", "SEO"],
-    tone: "#d32f2f",
-    preview: "aj",
-  },
-  {
-    id: "bookmyhour",
-    category: "apps",
-    title: "BookMyHour",
-    url: "https://bookmyhour.vercel.app/",
-    tags: ["Next.js", "Prisma", "Bookings"],
-    tone: "#6d28d9",
-    preview: "bookmyhour",
-  },
-  {
-    id: "arrow",
-    category: "tools",
-    title: "Template Web Arrow",
-    url: "https://arrow-template-web.vercel.app/",
-    tags: ["Next.js", "i18n", "PWA"],
-    tone: "#4f8cff",
-    preview: "arrow",
-  },
-  {
-    id: "lv",
-    category: "web",
-    title: "Lidia Villanueva Bolivar",
-    url: "https://lidia-villanueva-bolivar.vercel.app",
-    tags: ["Next.js", "i18n", "PWA"],
-    tone: "#c665ff",
-    preview: "lv",
-  },
-  {
-    id: "muiKit",
-    category: "tools",
-    title: "MUI Component Library",
-    url: "https://www.npmjs.com/package/@jlopvil/mui-kit",
-    tags: ["React", "TypeScript", "Material UI"],
-    tone: "#1565c0",
-    preview: "muiKit",
-  },
-  featuredProject,
-] as const;
 
 export function HeroSection() {
   const t = useTranslations("Home");
@@ -105,37 +26,15 @@ export function HeroSection() {
           {t("location")}
         </div>
         <h1>{portfolioOwner}</h1>
+        <p className="hero-role">{t("role")}</p>
         <p className="hero-description">{t("heroDescription")}</p>
         <div className="hero-actions">
-          <Button
-            href="#proyectos"
-            endIcon={<ArrowOutward />}
-            sx={{
-              bgcolor: "var(--acid)",
-              color: "var(--ink)",
-              borderRadius: 99,
-              px: 3,
-              py: 1.75,
-              fontSize: 15,
-              "&:hover": { bgcolor: "#c9f236", transform: "translateY(-3px)" },
-            }}
-          >
-            {t("viewWork")}
-          </Button>
-          <Button
-            component={LocaleLink}
-            href="/sobre-mi"
-            startIcon={<LockOutlined />}
-            variant="outlined"
-            sx={{
-              borderRadius: 99,
-              borderColor: "var(--line)",
-              px: 2.5,
-              py: 1.5,
-            }}
-          >
-            {t("navAbout")}
-          </Button>
+          <a className="primary-action" href="#contacto">
+            {t("footerTitle")} <ArrowDownward fontSize="small" />
+          </a>
+          <a href="#proyectos">
+            {t("viewWork")} <ArrowDownward fontSize="small" />
+          </a>
         </div>
       </div>
       <a
@@ -147,12 +46,50 @@ export function HeroSection() {
         <span className="hero-feature-copy">
           <span>{t("featuredProject")}</span>
           <strong>{featuredProject.title}</strong>
-          <span>{t(`projects.${featuredProject.id}.eyebrow`)}</span>
+          <span>{t("featureDetail")}</span>
         </span>
         <span className="hero-feature-arrow" aria-hidden="true">
           <ArrowOutward />
         </span>
       </a>
+    </section>
+  );
+}
+
+function Collaboration() {
+  const t = useTranslations("Home");
+  const [status, setStatus] = useState<"copied" | "manual" | null>(null);
+
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(email);
+      setStatus("copied");
+    } catch {
+      setStatus("manual");
+    }
+  }
+
+  return (
+    <section id="contacto" className="collab" aria-label={t("contact")}>
+      <article>
+        <div className="collab-heading">
+          <CodeRounded />
+          <h2>{t("projectTitle")}</h2>
+        </div>
+        <p>{t("projectText")}</p>
+        <a
+          href={`mailto:${email}?subject=${encodeURIComponent(t("projectSubject"))}&body=${encodeURIComponent(t("projectBody"))}`}
+        >
+          {t("projectAction")} <ArrowOutward fontSize="small" />
+        </a>
+      </article>
+      <div className="direct-contact">
+        <a href={`mailto:${email}`}>{email}</a>
+        <button type="button" onClick={copyEmail}>
+          {status === "copied" ? <Check /> : <ContentCopy />}
+          <span aria-live="polite">{t(status ?? "copy")}</span>
+        </button>
+      </div>
     </section>
   );
 }
@@ -183,7 +120,9 @@ function ProjectArticle({
         rel="noopener noreferrer"
         aria-label={t("openProject", { title: project.title })}
       >
-        <ProjectPreview type={project.preview} tone={project.tone} />
+        <div aria-hidden="true">
+          <ProjectPreview type={project.preview} tone={project.tone} />
+        </div>
         <span className="project-open">
           <NorthEast fontSize="small" />
         </span>
@@ -284,6 +223,7 @@ export function HomeContent() {
   return (
     <>
       <HeroSection />
+      <Collaboration />
       <ProjectsSection />
     </>
   );

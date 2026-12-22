@@ -38,10 +38,14 @@ function SiteHeader({ about }: { about: boolean }) {
         borderBottom: "1px solid var(--line)",
       }}
     >
-      <Container maxWidth={false} sx={{ px: { xs: 2.5, md: 5, lg: 8 } }}>
+      <Container
+        maxWidth={false}
+        style={{ maxWidth: 1600 }}
+        sx={{ px: { xs: 2.5, md: 5, lg: 8 } }}
+      >
         <Box
           sx={{
-            minHeight: { xs: 104, md: 88 },
+            minHeight: { xs: 96, md: 76 },
             py: { xs: 1.5, md: 2 },
             display: "grid",
             gridTemplateColumns: { xs: "1fr auto", md: "1fr auto 1fr" },
@@ -165,28 +169,9 @@ function SiteHeader({ about }: { about: boolean }) {
             gap={{ md: 2, lg: 3 }}
             sx={{ gridColumn: { xs: "2", md: "3" }, gridRow: "1" }}
           >
-            <Typography
-              sx={{
-                display: { xs: "none", lg: "flex" },
-                alignItems: "center",
-                gap: 1,
-                whiteSpace: "nowrap",
-                fontSize: 12,
-                fontWeight: 600,
-                color: "text.secondary",
-              }}
-            >
-              <Box
-                component="span"
-                sx={{
-                  width: 7,
-                  height: 7,
-                  borderRadius: "50%",
-                  bgcolor: "#8eaf22",
-                }}
-              />
-              {t("availability")}
-            </Typography>
+            <LocaleLink className="nav-contact" href="/#contacto">
+              {t("contact")}
+            </LocaleLink>
             <LanguageDropdown />
           </Stack>
         </Box>
@@ -207,7 +192,11 @@ export function PortfolioShell({
       <CssBaseline />
       <SiteHeader about={about} />
       <Box component="main">
-        <Container maxWidth={false} sx={{ px: { xs: 2.5, md: 5, lg: 8 } }}>
+        <Container
+          maxWidth={false}
+          style={{ maxWidth: 1600 }}
+          sx={{ px: { xs: 2.5, md: 5, lg: 8 } }}
+        >
           {children}
         </Container>
       </Box>

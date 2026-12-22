@@ -10,10 +10,9 @@
     "navProjects": "Proyectos",
     "navigation": "Navegación principal",
     "languageSelector": "Seleccionar idioma",
-    "availability": "Disponible para nuevos retos",
     "location": "Cerdanyola del Vallès, Barcelona",
-    "heroDescription": "Soy desarrollador full stack especializado en frontend. Diseño y desarrollo aplicaciones web con React, Next.js y TypeScript.",
-    "viewWork": "Ver trabajo seleccionado",
+    "heroDescription": "Desde Barcelona, desarrollo webs y aplicaciones con React, Next.js y TypeScript. También lidero equipos frontend y diseño sistemas de componentes.",
+    "viewWork": "Ver proyectos",
     "selectedWork": "Trabajo seleccionado",
     "visitProject": "Visitar proyecto",
     "openProject": "Abrir {title}",
@@ -72,7 +71,7 @@
       }
     },
     "navAbout": "Sobre mí",
-    "workIntro": "Ideas distintas. La misma atención al detalle.",
+    "workIntro": "Filtra por tipo de proyecto y prueba cada uno en directo.",
     "filterLabel": "Filtrar proyectos",
     "resultCount": "{count} proyectos",
     "filters": {
@@ -80,7 +79,19 @@
       "apps": "Aplicaciones",
       "web": "Webs",
       "tools": "Herramientas"
-    }
+    },
+    "contact": "Contacto",
+    "role": "Desarrollador full stack · Especialista en frontend",
+    "featureDetail": "Busca por autor, escucha un cuento y retoma la lectura donde la dejaste.",
+    "projectTitle": "Para tu negocio",
+    "projectText": "Creo webs que explican tus servicios y aplicaciones a medida para gestionar reservas, clientes y tareas del día a día.",
+    "projectAction": "Cuéntame tu proyecto",
+    "projectSubject": "Proyecto de desarrollo web",
+    "projectBody": "Hola Javier,\n\nMe gustaría desarrollar…\nEl objetivo es…\nEl plazo que tengo en mente es…",
+    "copy": "Copiar correo",
+    "copied": "Correo copiado",
+    "manual": "Selecciona el correo para copiarlo",
+    "footerIntro": "Cuéntame qué tienes en mente para tu web."
   },
   "Legal": {
     "backHome": "Volver al inicio",
@@ -270,11 +281,16 @@
       "contact": "Contactar por correo"
     },
     "viewResume": "Ver CV (PDF)",
-    "resumePreviewAlt": "Vista previa del currículum de Javier López Villanueva"
+    "resumePreviewAlt": "Vista previa del currículum de Javier López Villanueva",
+    "teamTitle": "Para tu equipo",
+    "teamText": "Combino programación y liderazgo técnico. Defino la arquitectura frontend, reviso código y acompaño a otros desarrolladores desde la planificación hasta la entrega.",
+    "teamAction": "Proponme un puesto",
+    "teamSubject": "Oportunidad profesional",
+    "teamBody": "Hola Javier,\n\nTe escribo desde…\nBuscamos a alguien para…\nLa modalidad de trabajo es…"
   },
-  "InterviewAccess": {
+  "Access": {
     "title": "Acceso a Sobre mí",
-    "description": "Introduce el código que te he compartido para ver mi trayectoria, carta de presentación y CV.",
+    "description": "Introduce el código que te he compartido para acceder a esta sección.",
     "code": "Código de acceso",
     "cancel": "Volver al portfolio",
     "submit": "Acceder",

@@ -18,7 +18,7 @@ import { Link, useRouter } from "../../../i18n/navigation";
 import { unlockInterview } from "./actions";
 
 export default function AccessDialog() {
-  const t = useTranslations("InterviewAccess");
+  const t = useTranslations("Access");
   const router = useRouter();
   const [error, submit, pending] = useActionState(unlockInterview, null);
 

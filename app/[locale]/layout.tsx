@@ -1,4 +1,3 @@
-import SiteLoader from "../site-loader";
 import type { Metadata } from "next";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages } from "next-intl/server";
@@ -27,13 +26,12 @@ export default async function LocaleLayout({ children, params }: Props) {
   const { locale } = await params;
 
   if (!hasLocale(routing.locales, locale)) notFound();
-  const { Home, InterviewAccess } = await getMessages({ locale });
+  const { Home, Access } = await getMessages({ locale });
 
   return (
     <html lang={locale}>
       <body>
-        <SiteLoader />
-        <NextIntlClientProvider messages={{ Home, InterviewAccess }}>
+        <NextIntlClientProvider messages={{ Home, Access }}>
           {children}
         </NextIntlClientProvider>
       </body>
