@@ -57,13 +57,13 @@ const projects = [
     preview: "aj",
   },
   {
-    id: "turnia",
+    id: "bookmyhour",
     category: "apps",
-    title: "Turnia",
-    url: "https://turnia-topaz.vercel.app/",
+    title: "BookMyHour",
+    url: "https://bookmyhour.vercel.app/",
     tags: ["Next.js", "Prisma", "Bookings"],
     tone: "#6d28d9",
-    preview: "turnia",
+    preview: "bookmyhour",
   },
   {
     id: "arrow",

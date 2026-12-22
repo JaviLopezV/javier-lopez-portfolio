@@ -3,7 +3,7 @@
 import { Stack, Typography } from "@jlopvil/mui-kit";
 import { Box } from "@mui/material";
 
-export function TurniaPreview({ tone }: { tone: string }) {
+export function BookMyHourPreview({ tone }: { tone: string }) {
   const days = ["L", "M", "X", "J", "V"];
   return (
     <Box sx={{ pt: 3 }}>

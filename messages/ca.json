@@ -42,9 +42,9 @@
         "eyebrow": "Web corporativa",
         "description": "Plataforma multilingüe per a una empresa especialitzada en protecció contra incendis, manteniment i inspeccions de baixa tensió."
       },
-      "turnia": {
-        "eyebrow": "Plataforma de reserves",
-        "description": "Els negocis publiquen els horaris i gestionen les cites des d’un tauler. Els clients poden reservar a través d’un enllaç sense crear un compte."
+      "bookmyhour": {
+        "eyebrow": "Agenda i reserves en línia per a negocis",
+        "description": "Organitza les cites i les classes, defineix horaris i places i comparteix un enllaç perquè els clients reservin en línia."
       },
       "muiKit": {
         "eyebrow": "Sistema de disseny",
@@ -228,7 +228,7 @@
     "eyebrow": "Sobre mi",
     "title": "Tecnologia amb criteri.\nProducte amb propòsit.",
     "intro": "Soc Javier López Villanueva, desenvolupador full stack especialitzat en frontend. Combino el desenvolupament d’aplicacions de principi a fi amb l’arquitectura frontend i el lideratge d’equips per crear productes fiables i fàcils de mantenir.",
-    "independentWork": "A més de la feina en producte, desenvolupo plataformes multilingües, eines privades i una biblioteca pública de components React. Entre els meus projectes hi ha Next CV Builder, Turnia, Mantenimientos AJ, Template Web Arrow i el web de Lidia Villanueva Bolívar, amb atenció a l’accessibilitat, l’experiència d’usuari i la qualitat del codi.",
+    "independentWork": "A més de la feina en producte, desenvolupo plataformes multilingües, eines privades i una biblioteca pública de components React. Entre els meus projectes hi ha Next CV Builder, BookMyHour, Mantenimientos AJ, Template Web Arrow i el web de Lidia Villanueva Bolívar, amb atenció a l’accessibilitat, l’experiència d’usuari i la qualitat del codi.",
     "experience": "Experiència",
     "skills": "Tecnologies principals",
     "education": "Formació",
